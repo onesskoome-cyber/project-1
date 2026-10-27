@@ -4,23 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Koome Onesmus — Full-Stack Developer</title>
-  <meta name="description" content="Portfolio of Koome Onesmus — full-stack developer. Projects, blog and contact.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c3aed'/><stop offset='1' stop-color='%2306b6d4'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' text-anchor='middle' fill='white'>K</text></svg>">
+  <meta name="description" content="Koome Onesmus is a full-stack developer building web software end to end — interfaces, APIs, data and deployment.">
+  <meta name="theme-color" content="#0e2a5c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230e2a5c'/><rect x='10' y='10' width='80' height='80' fill='none' stroke='%23ff6a2b' stroke-width='2'/><text x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23f1ede2'>K</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home">
 
   <div class="scroll-progress" id="scrollProgress"></div>
-
-  <div class="bg-decor">
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
-    <div class="grid-overlay"></div>
-  </div>
 
   <header class="site-nav">
     <div class="nav-inner">
@@ -40,106 +35,171 @@
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container">
-        <span class="hero-badge">// hello, world — meet Koome</span>
-        <h1>Hi, I'm <span class="gradient-text">Koome Onesmus</span>.</h1>
-        <h2 class="type-line">I <span id="typewriter" class="gradient-text"></span><span class="cursor">_</span></h2>
-        <!-- EDIT: write your own one-liner here -->
-        <p class="lead">A full-stack developer crafting fast, polished experiences for the web. This is where my code, projects and ideas live — have a look around.</p>
-        <div class="hero-cta">
-          <a href="projects.html" class="btn btn-primary">View my work</a>
-          <a href="contact.html" class="btn btn-ghost">Get in touch</a>
-        </div>
-        <!-- EDIT: swap these numbers for your real stats -->
-        <div class="hero-stats">
-          <div class="stat"><b>3+</b><span>Years of code</span></div>
-          <div class="stat"><b>12+</b><span>Projects shipped</span></div>
-          <div class="stat"><b>100%</b><span>Curiosity</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURED PROJECTS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head row reveal">
-          <div>
-            <span class="kicker">Portfolio</span>
-            <h2>Featured projects</h2>
-            <p>A few things I've designed, built and shipped recently.</p>
+    <!-- COVER -->
+    <section class="cover" aria-labelledby="cover-title">
+      <div class="container cover-grid">
+        <div class="cover-copy">
+          <p class="cover-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Full-stack developer · Remote, worldwide
+          </p>
+          <h1 class="cover-title" id="cover-title">Web software,<br><em>end to end.</em></h1>
+          <p class="cover-lead">I'm Koome Onesmus. I design the interface, write the logic, shape the data, and ship the result. This is the work — and the notes from building it.</p>
+          <div class="cover-actions">
+            <a href="projects.html" class="btn btn-primary">See the work</a>
+            <a href="contact.html" class="btn btn-ghost">Start a conversation</a>
           </div>
-          <a href="projects.html" class="view-all">View all projects →</a>
+          <p class="cover-now"><span>Now</span> Building a school management system — admissions, academics and finance.</p>
         </div>
-        <div class="card-grid">
-          <article class="card project-card reveal">
-            <div class="project-thumb t1">A</div>
-            <h3>Aurora Dashboard</h3>
-            <p>A real-time analytics dashboard with animated charts, dark mode and a clean component system.</p>
-            <div class="chip-row"><span class="chip">React</span><span class="chip">Chart.js</span><span class="chip">CSS</span></div>
-            <div class="project-links"><!-- EDIT: add your repo/demo links --><a href="#">GitHub ↗</a><a href="#">Live demo ↗</a></div>
-          </article>
-          <article class="card project-card reveal">
-            <div class="project-thumb t2">T</div>
-            <h3>TaskFlow</h3>
-            <p>A kanban-style task manager with drag-and-drop, local storage sync and keyboard shortcuts.</p>
-            <div class="chip-row"><span class="chip">JavaScript</span><span class="chip">LocalStorage</span></div>
-            <div class="project-links"><a href="#">GitHub ↗</a><a href="#">Live demo ↗</a></div>
-          </article>
-          <article class="card project-card reveal">
-            <div class="project-thumb t4">F</div>
-            <h3>API Forge</h3>
-            <p>A CLI that scaffolds production-ready REST APIs with auth, validation and tests in seconds.</p>
-            <div class="chip-row"><span class="chip">Node.js</span><span class="chip">CLI</span></div>
-            <div class="project-links"><a href="#">GitHub ↗</a></div>
-          </article>
-        </div>
+
+        <aside class="stack" aria-label="How I work across the stack">
+          <div class="stack-head"><span>The stack</span><span>Full depth</span></div>
+          <ol class="stack-list">
+            <li class="stack-layer">
+              <span class="layer-index">01</span>
+              <div>
+                <span class="layer-name">Interface</span>
+                <p class="layer-tools">HTML · CSS · JavaScript · React</p>
+              </div>
+              <span class="layer-note">What people touch</span>
+            </li>
+            <li class="stack-layer">
+              <span class="layer-index">02</span>
+              <div>
+                <span class="layer-name">Logic</span>
+                <p class="layer-tools">Node.js · Python · REST APIs</p>
+              </div>
+              <span class="layer-note">What makes it work</span>
+            </li>
+            <li class="stack-layer">
+              <span class="layer-index">03</span>
+              <div>
+                <span class="layer-name">Data</span>
+                <p class="layer-tools">SQL · Schemas · Storage</p>
+              </div>
+              <span class="layer-note">What it remembers</span>
+            </li>
+            <li class="stack-layer">
+              <span class="layer-index">04</span>
+              <div>
+                <span class="layer-name">Ship</span>
+                <p class="layer-tools">Git · Linux · Deployment</p>
+              </div>
+              <span class="layer-note">What gets it live</span>
+            </li>
+          </ol>
+          <div class="stack-foot"><span>Request ↓</span><span>Response ↑</span></div>
+        </aside>
       </div>
     </section>
 
-    <!-- LATEST POSTS -->
-    <section class="section">
+    <!-- SELECTED WORK -->
+    <section class="work" aria-labelledby="work-title">
       <div class="container">
-        <div class="section-head row reveal">
+        <div class="sec-head reveal">
           <div>
-            <span class="kicker">Blog</span>
-            <h2>Latest from the blog</h2>
-            <p>Notes, lessons and things I wish I knew earlier.</p>
+            <p class="kicker-new">Selected work</p>
+            <h2 id="work-title">Things I've built</h2>
+            <p>Interfaces, tools and systems taken from sketch to production.</p>
           </div>
-          <a href="blog.html" class="view-all">Read the blog →</a>
+          <a href="projects.html" class="view-all-new">All projects →</a>
         </div>
-        <div class="card-grid">
-          <article class="card post-card reveal">
-            <div class="post-meta"><span>Sep 14, 2026</span><span class="dot">•</span><span>6 min read</span></div>
-            <h3>How I Built This Portfolio (and What I'd Do Differently)</h3>
-            <p>From a blank folder to a live GitHub Pages site — the stack, the design calls and the mistakes worth repeating.</p>
-            <a href="blog.html" class="read-more">Read more →</a>
+
+        <div class="work-list">
+          <article class="work-row reveal" style="--i: 0">
+            <div class="work-plate" aria-hidden="true">
+              <span>A</span>
+              <small>Web app</small>
+            </div>
+            <div class="work-body">
+              <h3>Aurora Dashboard</h3>
+              <p>A real-time analytics dashboard with animated charts, dark mode and a clean component system.</p>
+              <ul class="work-tags"><li>React</li><li>Chart.js</li><li>CSS</li></ul>
+              <div class="work-links"><a href="#">GitHub ↗</a><a href="#">Live demo ↗</a></div>
+            </div>
           </article>
-          <article class="card post-card reveal">
-            <div class="post-meta"><span>Aug 30, 2026</span><span class="dot">•</span><span>4 min read</span></div>
-            <h3>5 CSS Tricks That Instantly Make a Site Look Modern</h3>
-            <p>Gradients, glass, motion and three more small details that add up to a big visual upgrade.</p>
-            <a href="blog.html" class="read-more">Read more →</a>
+
+          <article class="work-row reveal" style="--i: 1">
+            <div class="work-plate" aria-hidden="true">
+              <span>T</span>
+              <small>Web app</small>
+            </div>
+            <div class="work-body">
+              <h3>TaskFlow</h3>
+              <p>A kanban-style task manager with drag-and-drop, local storage sync and keyboard shortcuts.</p>
+              <ul class="work-tags"><li>JavaScript</li><li>LocalStorage</li></ul>
+              <div class="work-links"><a href="#">GitHub ↗</a><a href="#">Live demo ↗</a></div>
+            </div>
           </article>
-          <article class="card post-card reveal">
-            <div class="post-meta"><span>Aug 2, 2026</span><span class="dot">•</span><span>5 min read</span></div>
-            <h3>From Idea to Deploy: My 2026 Workflow</h3>
-            <p>The tools and habits that take a project from a text file to a live URL without losing momentum.</p>
-            <a href="blog.html" class="read-more">Read more →</a>
+
+          <article class="work-row reveal" style="--i: 2">
+            <div class="work-plate" aria-hidden="true">
+              <span>F</span>
+              <small>Tool</small>
+            </div>
+            <div class="work-body">
+              <h3>API Forge</h3>
+              <p>A CLI that scaffolds production-ready REST APIs with auth, validation and tests in seconds.</p>
+              <ul class="work-tags"><li>Node.js</li><li>CLI</li></ul>
+              <div class="work-links"><a href="#">GitHub ↗</a></div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section">
+    <!-- NOTES -->
+    <section class="notes" aria-labelledby="notes-title">
       <div class="container">
-        <div class="cta-card reveal">
-          <h2>Have an idea? Let's build it together.</h2>
-          <p>I'm open to freelance work, collaborations and interesting problems. If it lives on the web, I'd love to hear about it.</p>
-          <a href="contact.html" class="btn btn-primary">Say hello</a>
+        <div class="sec-head reveal">
+          <div>
+            <p class="kicker-new">Notes</p>
+            <h2 id="notes-title">From the workbench</h2>
+            <p>What I'm learning, fixing and thinking about.</p>
+          </div>
+          <a href="blog.html" class="view-all-new">All posts →</a>
         </div>
+
+        <div class="notes-list">
+          <article class="post-row reveal" style="--i: 0">
+            <div class="post-meta-new"><span>Sep 14, 2026</span><span>6 min read</span></div>
+            <div class="post-body">
+              <h3><a href="blog.html">How I Built This Portfolio (and What I'd Do Differently)</a></h3>
+              <p>From a blank folder to a live GitHub Pages site — the stack, the design calls and the mistakes worth repeating.</p>
+            </div>
+            <a class="post-arrow" href="blog.html" aria-hidden="true" tabindex="-1">Read →</a>
+          </article>
+
+          <article class="post-row reveal" style="--i: 1">
+            <div class="post-meta-new"><span>Aug 30, 2026</span><span>4 min read</span></div>
+            <div class="post-body">
+              <h3><a href="blog.html">5 CSS Tricks That Instantly Make a Site Look Modern</a></h3>
+              <p>Gradients, glass, motion and three more small details that add up to a big visual upgrade.</p>
+            </div>
+            <a class="post-arrow" href="blog.html" aria-hidden="true" tabindex="-1">Read →</a>
+          </article>
+
+          <article class="post-row reveal" style="--i: 2">
+            <div class="post-meta-new"><span>Aug 2, 2026</span><span>5 min read</span></div>
+            <div class="post-body">
+              <h3><a href="blog.html">From Idea to Deploy: My 2026 Workflow</a></h3>
+              <p>The tools and habits that take a project from a text file to a live URL without losing momentum.</p>
+            </div>
+            <a class="post-arrow" href="blog.html" aria-hidden="true" tabindex="-1">Read →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-band" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker-new">Contact</p>
+          <h2 id="contact-title">Have an idea?<br><em>Let's build it.</em></h2>
+          <p>I'm open to freelance work, collaborations and interesting problems. If it lives on the web, I'd like to hear about it.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Start a conversation</a>
       </div>
     </section>
 
